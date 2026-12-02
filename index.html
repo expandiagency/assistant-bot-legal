@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Havrylevskyi Assistant Bot</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#ffffff; --muted:#555; --link:#0a58ca; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececec; --bg:#141414; --muted:#aaa; --link:#7ab7ff; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:48px 16px; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  p.muted { color:var(--muted); margin-top:0; }
+  a { color:var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Havrylevskyi Assistant Bot</h1>
+  <p class="muted">A private personal assistant. Not a public service.</p>
+
+  <p>Havrylevskyi Assistant Bot is a Telegram bot built and used by one person for their own needs. It is not offered
+  to the public, and only its owner's Telegram account can use it.</p>
+
+  <p>With the owner's permission it uses Google APIs to:</p>
+  <ul>
+    <li><strong>Google Calendar</strong> — read the owner's events and create events the owner confirms in Telegram;
+      send reminders and a daily plan.</li>
+    <li><strong>Gmail (read-only)</strong> — read the owner's incoming messages to suggest calendar events and tasks.
+      The bot never sends, deletes or changes email.</li>
+  </ul>
+
+  <p>Every suggested event or task is created only after the owner confirms it with a button.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
